@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.pdf
+
+# Data
+*.parquet
+*.csv
+*.pkl
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Environment
+.env
+
+# Models
+*.ckpt
+*.pt
+*.onnx
+
